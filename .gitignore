@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+
+# Internal project notes & recordings (not part of the website)
+*.docx
+*.mp4

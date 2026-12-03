@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voyara — Luxury Tours &amp; Bespoke Travel</title>
+  <meta name="description" content="Voyara crafts bespoke luxury journeys — private villas, curated tours, first-class flights and personal concierge to the world's most extraordinary destinations.">
+  <meta name="theme-color" content="#0b1424">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Voyara">
+  <meta property="og:title" content="Voyara — Luxury Tours & Bespoke Travel">
+  <meta property="og:description" content="Journeys crafted beyond the ordinary. Private villas, curated tours and 24/7 concierge.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-1.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ============ SVG SPRITE ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="lg-gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#f1dcae"/><stop offset=".5" stop-color="#c8a96a"/><stop offset="1" stop-color="#9c7a42"/>
+      </linearGradient>
+    </defs>
+    <symbol id="logo-mark" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="30" fill="none" stroke="url(#lg-gold)" stroke-width="1.4"/>
+      <circle cx="32" cy="32" r="22.5" fill="none" stroke="url(#lg-gold)" stroke-width=".6" opacity=".55"/>
+      <path opacity=".7" fill="url(#lg-gold)" d="M32 32 L41.5 22.5 L34 30 Z M32 32 L41.5 41.5 L34 34 Z M32 32 L22.5 41.5 L30 34 Z M32 32 L22.5 22.5 L30 30 Z"/>
+      <path fill="#f1dcae" d="M32 5 L28.6 28.6 L32 32 Z M59 32 L35.4 28.6 L32 32 Z M32 59 L35.4 35.4 L32 32 Z M5 32 L28.6 35.4 L32 32 Z"/>
+      <path fill="#a8864c" d="M32 5 L35.4 28.6 L32 32 Z M59 32 L35.4 35.4 L32 32 Z M32 59 L28.6 35.4 L32 32 Z M5 32 L28.6 28.6 L32 32 Z"/>
+      <circle cx="32" cy="32" r="2.2" fill="#0b1424" stroke="#f1dcae" stroke-width=".8"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 5l-7 7 7 7"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M2 9h20M12 22 8 9l4-6 4 6-4 13"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+    <symbol id="i-hotel" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></symbol>
+    <symbol id="i-yacht" viewBox="0 0 24 24"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2c1.3 0 1.9.5 2.5 1"/><path d="M19.4 17.5 21 13H3l1.6 4.5"/><path d="M12 13V2l6 9h-6M10 5 6 11h4"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17H3v-5l2-5h14l2 5v5h-2M3 12h18M9.5 17h5"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M2 18h20M4 18a8 8 0 0 1 16 0M12 10V7M10 7h4"/></symbol>
+    <symbol id="i-passport" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 17h6"/></symbol>
+    <symbol id="i-dining" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="11" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.9 4 12 4 12 4s-6.9 0-8.5.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.6 2.8 2.8 0 0 0 2 2c1.6.4 8.5.4 8.5.4s6.9 0 8.5-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.6z"/><path d="m10 15 5-3-5-3z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 48 48"><path fill="currentColor" stroke="none" d="M8 36V25.6C8 16.5 12.6 10.6 21.2 8l1.6 3.6c-4.8 1.9-7.3 5.3-7.6 10H21V36H8zm19 0V25.6c0-9.1 4.6-15 13.2-17.6l1.6 3.6c-4.8 1.9-7.3 5.3-7.6 10H40V36H27z"/></symbol>
+  </svg>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__mark"><use href="#logo-mark"/></svg>
+      <div class="preloader__word">VOYARA</div>
+      <div class="preloader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Voyara home">
+        <svg class="logo__mark"><use href="#logo-mark"/></svg>
+        <span class="logo__text">
+          <span class="logo__name">VOYARA</span>
+          <span class="logo__tag">LUXURY JOURNEYS</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#destinations">Destinations</a></li>
+          <li><a class="nav__link" href="#journeys">Journeys</a></li>
+          <li><a class="nav__link" href="#services">Services</a></li>
+          <li><a class="nav__link" href="#gallery">Gallery</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--gold">Plan Your Journey <svg class="i"><use href="#i-arrow"/></svg></a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__slides">
+        <div class="hero__slide is-active" data-place="Lago di Braies, Italian Dolomites"><img src="assets/img/hero-1.jpg" alt="Wooden boat on an emerald alpine lake surrounded by mountains"></div>
+        <div class="hero__slide" data-place="Cliffside Retreat, Bali"><img src="assets/img/hero-2.jpg" alt="Infinity pool overlooking the ocean at a luxury resort" loading="lazy"></div>
+        <div class="hero__slide" data-place="Private Beaches, Seychelles"><img src="assets/img/hero-3.jpg" alt="Golden sunset over a tropical beach" loading="lazy"></div>
+      </div>
+      <div class="hero__overlay"></div>
+
+      <div class="container hero__content">
+        <span class="eyebrow" data-anim style="--d:.2s">Bespoke Luxury Travel · Since 2008</span>
+        <h1 data-anim style="--d:.4s">Journeys crafted <br><em>beyond the ordinary</em></h1>
+        <p class="hero__text" data-anim style="--d:.6s">Private villas, hidden coastlines and once-in-a-lifetime moments — designed around you by travel curators who know the world by heart.</p>
+        <div class="hero__actions" data-anim style="--d:.8s">
+          <a href="#journeys" class="btn btn--gold">Explore Journeys <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a href="#contact" class="btn btn--ghost">Speak to a Curator</a>
+        </div>
+      </div>
+
+      <div class="hero__meta">
+        <div class="hero__counter"><b id="heroNum">01</b>/ 03</div>
+        <div class="hero__place"><svg class="i"><use href="#i-pin"/></svg><span id="heroPlace">Lago di Braies, Italian Dolomites</span></div>
+        <div class="hero__dots" id="heroDots">
+          <button class="hero__dot is-active" aria-label="Slide 1"></button>
+          <button class="hero__dot" aria-label="Slide 2"></button>
+          <button class="hero__dot" aria-label="Slide 3"></button>
+        </div>
+      </div>
+
+      <!-- Search -->
+      <div class="search">
+        <div class="container">
+          <form class="search__panel" id="searchForm">
+            <div class="search__field">
+              <label for="s-dest"><svg class="i"><use href="#i-pin"/></svg>Destination</label>
+              <select id="s-dest">
+                <option>Anywhere in the world</option>
+                <option>Maldives</option>
+                <option>Santorini, Greece</option>
+                <option>Kyoto, Japan</option>
+                <option>Swiss &amp; Italian Alps</option>
+                <option>Bali, Indonesia</option>
+                <option>Dubai, UAE</option>
+              </select>
+            </div>
+            <div class="search__field">
+              <label for="s-date"><svg class="i"><use href="#i-cal"/></svg>Departure</label>
+              <input type="date" id="s-date">
+            </div>
+            <div class="search__field">
+              <label for="s-guests"><svg class="i"><use href="#i-users"/></svg>Travellers</label>
+              <select id="s-guests">
+                <option>2 Adults</option>
+                <option>1 Adult</option>
+                <option>2 Adults, 1 Child</option>
+                <option>Family (4+)</option>
+                <option>Private Group</option>
+              </select>
+            </div>
+            <div class="search__field">
+              <label for="s-style"><svg class="i"><use href="#i-gem"/></svg>Experience</label>
+              <select id="s-style">
+                <option>Honeymoon</option>
+                <option>Beach &amp; Island</option>
+                <option>Culture &amp; Heritage</option>
+                <option>Adventure</option>
+                <option>Wellness Retreat</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--gold"><svg class="i"><use href="#i-search"/></svg>Search</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__media" data-reveal="left">
+            <div class="about__img-main"><img src="assets/img/about-1.jpg" alt="Luxury resort pool at golden hour" loading="lazy"></div>
+            <div class="about__img-sub"><img src="assets/img/about-2.jpg" alt="Traveller relaxing in an airport lounge" loading="lazy"></div>
+            <div class="about__badge">
+              <svg class="ring" viewBox="0 0 134 134" aria-hidden="true">
+                <defs><path id="circlePath" d="M67 67 m-54 0 a54 54 0 1 1 108 0 a54 54 0 1 1 -108 0"/></defs>
+                <text><textPath href="#circlePath">· Years of Excellence · Award Winning ·</textPath></text>
+              </svg>
+              <b>18+</b>
+            </div>
+          </div>
+
+          <div class="about__content" data-reveal="right">
+            <span class="eyebrow">Who We Are</span>
+            <h2>The art of travel, <em>perfected</em> over two decades</h2>
+            <p class="lead">Voyara is a boutique travel house for those who expect more from the world. Every itinerary is handcrafted — from private-jet transfers and overwater villas to after-hours museum tours — so all you have to do is arrive.</p>
+            <ul class="about__features">
+              <li><span class="ic"><svg class="i"><use href="#i-check"/></svg></span>Personal travel curator, 24/7</li>
+              <li><span class="ic"><svg class="i"><use href="#i-check"/></svg></span>Handpicked 5-star stays</li>
+              <li><span class="ic"><svg class="i"><use href="#i-check"/></svg></span>Private guides &amp; chauffeurs</li>
+              <li><span class="ic"><svg class="i"><use href="#i-check"/></svg></span>Fully flexible bookings</li>
+            </ul>
+            <div class="about__sign">
+              <img src="assets/img/founder.jpg" alt="Adrian Vale, founder" loading="lazy">
+              <div>
+                <strong>Adrian Vale</strong>
+                <span>Founder &amp; Chief Curator</span>
+              </div>
+              <span class="signature">A. Vale</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat" data-reveal style="--d:0s"><div class="stat__num"><span data-count="12500">0</span><sup>+</sup></div><div class="stat__label">Journeys Crafted</div></div>
+          <div class="stat" data-reveal style="--d:.1s"><div class="stat__num"><span data-count="96">0</span><sup>+</sup></div><div class="stat__label">Countries</div></div>
+          <div class="stat" data-reveal style="--d:.2s"><div class="stat__num"><span data-count="840">0</span><sup>+</sup></div><div class="stat__label">Luxury Partners</div></div>
+          <div class="stat" data-reveal style="--d:.3s"><div class="stat__num"><span data-count="99">0</span><sup>%</sup></div><div class="stat__label">Happy Travellers</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DESTINATIONS ============ -->
+    <section class="section section--sand" id="destinations">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Iconic Destinations</span>
+            <h2>Where will your <em>story</em> unfold?</h2>
+          </div>
+          <a href="#contact" class="link-arrow">View all destinations <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <div class="dest-grid">
+          <a href="#journeys" class="dest dest--wide dest--tall" data-reveal="zoom">
+            <img src="assets/img/dest-maldives.jpg" alt="Overwater villas in the Maldives" loading="lazy">
+            <span class="dest__tag">Indian Ocean</span>
+            <div class="dest__body"><div><h3>The Maldives</h3><p>From <b>$5,900</b> · 7 nights</p></div><span class="dest__go"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a href="#journeys" class="dest" data-reveal="zoom" style="--d:.1s">
+            <img src="assets/img/dest-santorini.jpg" alt="Whitewashed houses of Santorini" loading="lazy">
+            <span class="dest__tag">Greece</span>
+            <div class="dest__body"><div><h3>Santorini</h3><p>From <b>$3,450</b></p></div><span class="dest__go"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a href="#journeys" class="dest" data-reveal="zoom" style="--d:.2s">
+            <img src="assets/img/dest-kyoto.jpg" alt="Traditional street and pagoda in Kyoto" loading="lazy">
+            <span class="dest__tag">Japan</span>
+            <div class="dest__body"><div><h3>Kyoto</h3><p>From <b>$4,200</b></p></div><span class="dest__go"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a href="#journeys" class="dest" data-reveal="zoom" style="--d:.1s">
+            <img src="assets/img/dest-paris.jpg" alt="Eiffel Tower over the Seine at dusk" loading="lazy">
+            <span class="dest__tag">France</span>
+            <div class="dest__body"><div><h3>Paris</h3><p>From <b>$2,950</b></p></div><span class="dest__go"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a href="#journeys" class="dest" data-reveal="zoom" style="--d:.2s">
+            <img src="assets/img/dest-dubai.jpg" alt="Dubai skyline at sunrise" loading="lazy">
+            <span class="dest__tag">UAE</span>
+            <div class="dest__body"><div><h3>Dubai</h3><p>From <b>$2,700</b></p></div><span class="dest__go"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a href="#journeys" class="dest" data-reveal="zoom" style="--d:.1s">
+            <img src="assets/img/dest-bali.jpg" alt="Lakeside temple in Bali" loading="lazy">
+            <span class="dest__tag">Indonesia</span>
+            <div class="dest__body"><div><h3>Bali</h3><p>From <b>$3,100</b></p></div><span class="dest__go"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a href="#journeys" class="dest" data-reveal="zoom" style="--d:.2s">
+            <img src="assets/img/dest-cinque.jpg" alt="Colourful cliffside village of Cinque Terre" loading="lazy">
+            <span class="dest__tag">Italy</span>
+            <div class="dest__body"><div><h3>Cinque Terre</h3><p>From <b>$3,600</b></p></div><span class="dest__go"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a href="#journeys" class="dest dest--wide" data-reveal="zoom" style="--d:.3s">
+            <img src="assets/img/dest-dolomites.jpg" alt="Turquoise lake beneath the Dolomites" loading="lazy">
+            <span class="dest__tag">The Alps</span>
+            <div class="dest__body"><div><h3>Swiss &amp; Italian Alps</h3><p>From <b>$4,750</b> · 8 nights</p></div><span class="dest__go"><svg class="i"><use href="#i-arrow"/></svg></span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEYS / PACKAGES ============ -->
+    <section class="section" id="journeys">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow">Signature Journeys</span>
+          <h2>Curated escapes, <em>flawlessly</em> delivered</h2>
+          <p class="lead">Our most-loved itineraries — each one tailored to your pace, your tastes and your dates.</p>
+        </div>
+
+        <div class="pkg-grid">
+          <article class="pkg" data-reveal style="--d:0s">
+            <div class="pkg__media">
+              <img src="assets/img/pkg-1.jpg" alt="Tropical resort pool surrounded by palms" loading="lazy">
+              <span class="pkg__badge">Bestseller</span>
+              <span class="pkg__days"><svg class="i"><use href="#i-clock"/></svg>8 Days · 7 Nights</span>
+            </div>
+            <div class="pkg__body">
+              <span class="pkg__loc"><svg class="i"><use href="#i-pin"/></svg>Phuket &amp; Phi Phi, Thailand</span>
+              <h3>Andaman Island Serenity</h3>
+              <div class="pkg__rating">
+                <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+                <span>4.9 (218 reviews)</span>
+              </div>
+              <ul class="pkg__incl">
+                <li><svg class="i"><use href="#i-plane"/></svg>Flights</li>
+                <li><svg class="i"><use href="#i-hotel"/></svg>Pool Villa</li>
+                <li><svg class="i"><use href="#i-yacht"/></svg>Private Yacht</li>
+              </ul>
+              <div class="pkg__foot">
+                <div class="pkg__price"><small>From</small><strong>$4,850 <span>/ person</span></strong></div>
+                <a href="#contact" class="btn btn--dark">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg" data-reveal style="--d:.15s">
+            <div class="pkg__media">
+              <img src="assets/img/pkg-2.jpg" alt="Luxury villa with illuminated pool at night" loading="lazy">
+              <span class="pkg__badge">Honeymoon</span>
+              <span class="pkg__days"><svg class="i"><use href="#i-clock"/></svg>10 Days · 9 Nights</span>
+            </div>
+            <div class="pkg__body">
+              <span class="pkg__loc"><svg class="i"><use href="#i-pin"/></svg>Ubud &amp; Uluwatu, Bali</span>
+              <h3>Bali Romance Collection</h3>
+              <div class="pkg__rating">
+                <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+                <span>5.0 (164 reviews)</span>
+              </div>
+              <ul class="pkg__incl">
+                <li><svg class="i"><use href="#i-plane"/></svg>Flights</li>
+                <li><svg class="i"><use href="#i-dining"/></svg>Private Dining</li>
+                <li><svg class="i"><use href="#i-car"/></svg>Chauffeur</li>
+              </ul>
+              <div class="pkg__foot">
+                <div class="pkg__price"><small>From</small><strong>$6,200 <span>/ person</span></strong></div>
+                <a href="#contact" class="btn btn--dark">Book Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg" data-reveal style="--d:.3s">
+            <div class="pkg__media">
+              <img src="assets/img/pkg-3.jpg" alt="Elegant resort with palm trees at sunset" loading="lazy">
+              <span class="pkg__badge">New</span>
+              <span class="pkg__days"><svg class="i"><use href="#i-clock"/></svg>7 Days · 6 Nights</span>
+            </div>
+            <div class="pkg__body">
+              <span class="pkg__loc"><svg class="i"><use href="#i-pin"/></svg>Marrakech &amp; Atlas, Morocco</span>
+              <h3>Riads &amp; Desert Stars</h3>
+              <div class="pkg__rating">
+                <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+                <span>4.9 (97 reviews)</span>
+              </div>
+              <ul class="pkg__incl">
+                <li><svg class="i"><use href="#i-plane"/></svg>Flights</li>
+                <li><svg class="i"><use href="#i-hotel"/></svg>Luxury Riad</li>
+                <li><svg class="i"><use href="#i-compass"/></svg>Private Guide</li>
+              </ul>
+              <div class="pkg__foot">
+                <div class="pkg__price"><small>From</small><strong>$3,980 <span>/ person</span></strong></div>
+                <a href="#contact" class="btn btn--dark">Book Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--dark services" id="services">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">The Voyara Difference</span>
+            <h2>Every detail, <em>quietly</em> taken care of</h2>
+          </div>
+          <p class="lead">One trusted team for every part of your journey — so it feels effortless from the first call to the flight home.</p>
+        </div>
+
+        <div class="svc-grid">
+          <div class="svc" data-reveal style="--d:0s"><span class="svc__num">01</span><div class="svc__icon"><svg class="i"><use href="#i-plane"/></svg></div><h3>First-Class &amp; Private Flights</h3><p>Premium cabins, private jets and VIP airport fast-track on every continent.</p></div>
+          <div class="svc" data-reveal style="--d:.1s"><span class="svc__num">02</span><div class="svc__icon"><svg class="i"><use href="#i-hotel"/></svg></div><h3>Handpicked Luxury Stays</h3><p>Exclusive rates and upgrades at the world's finest hotels, villas and lodges.</p></div>
+          <div class="svc" data-reveal style="--d:.2s"><span class="svc__num">03</span><div class="svc__icon"><svg class="i"><use href="#i-yacht"/></svg></div><h3>Yacht &amp; Cruise Charters</h3><p>Sail the Mediterranean, Caribbean or Andaman Sea on a crewed private yacht.</p></div>
+          <div class="svc" data-reveal style="--d:0s"><span class="svc__num">04</span><div class="svc__icon"><svg class="i"><use href="#i-car"/></svg></div><h3>Chauffeur &amp; Transfers</h3><p>Seamless door-to-door luxury transfers with professional drivers.</p></div>
+          <div class="svc" data-reveal style="--d:.1s"><span class="svc__num">05</span><div class="svc__icon"><svg class="i"><use href="#i-passport"/></svg></div><h3>Visa &amp; Documentation</h3><p>Expert handling of visas, permits and travel paperwork — no queues, no stress.</p></div>
+          <div class="svc" data-reveal style="--d:.2s"><span class="svc__num">06</span><div class="svc__icon"><svg class="i"><use href="#i-bell"/></svg></div><h3>24/7 Personal Concierge</h3><p>A dedicated curator on call around the clock, wherever you are in the world.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta">
+      <div class="cta__bg" id="ctaBg"></div>
+      <div class="container" data-reveal>
+        <span class="eyebrow">Your Next Chapter</span>
+        <h2>The world is waiting. <em>Let's go somewhere</em> unforgettable.</h2>
+        <p>Share your dream with us and receive a complimentary, fully personalised itinerary within 48 hours.</p>
+        <a href="#contact" class="btn btn--gold">Start Planning <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Moments Captured</span>
+            <h2>Through our <em>travellers'</em> eyes</h2>
+          </div>
+          <a href="#" class="link-arrow">@voyara.journeys <svg class="i"><use href="#i-insta"/></svg></a>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gal" data-reveal="zoom"><img src="assets/img/gal-1.jpg" alt="Temple at sunrise in Bali" loading="lazy"><span class="gal__zoom"><svg class="i"><use href="#i-plus"/></svg></span></figure>
+          <figure class="gal" data-reveal="zoom" style="--d:.08s"><img src="assets/img/gal-2.jpg" alt="Palm-fringed tropical beach" loading="lazy"><span class="gal__zoom"><svg class="i"><use href="#i-plus"/></svg></span></figure>
+          <figure class="gal" data-reveal="zoom" style="--d:.16s"><img src="assets/img/gal-3.jpg" alt="Desert road through red canyons" loading="lazy"><span class="gal__zoom"><svg class="i"><use href="#i-plus"/></svg></span></figure>
+          <figure class="gal" data-reveal="zoom" style="--d:.08s"><img src="assets/img/gal-4.jpg" alt="Northern lights over snowy mountains" loading="lazy"><span class="gal__zoom"><svg class="i"><use href="#i-plus"/></svg></span></figure>
+          <figure class="gal" data-reveal="zoom" style="--d:.16s"><img src="assets/img/gal-5.jpg" alt="Traveller exploring a narrow European street" loading="lazy"><span class="gal__zoom"><svg class="i"><use href="#i-plus"/></svg></span></figure>
+          <figure class="gal" data-reveal="zoom" style="--d:.24s"><img src="assets/img/gal-6.jpg" alt="Hiker overlooking a mountain lake" loading="lazy"><span class="gal__zoom"><svg class="i"><use href="#i-plus"/></svg></span></figure>
+          <figure class="gal" data-reveal="zoom" style="--d:.32s"><img src="assets/img/gal-7.jpg" alt="Sunlit misty mountain valley" loading="lazy"><span class="gal__zoom"><svg class="i"><use href="#i-plus"/></svg></span></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section section--sand testi" id="testimonials">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow">Guest Stories</span>
+          <h2>Words from our <em>travellers</em></h2>
+        </div>
+
+        <svg class="testi__quote-ic"><use href="#i-quote"/></svg>
+        <div class="testi__track" id="testiTrack">
+          <div class="testi__item is-active">
+            <blockquote>“Voyara turned our honeymoon into something we'll talk about forever. Every transfer, every dinner, every surprise was perfectly timed — we never once had to think.”</blockquote>
+            <div class="testi__person"><img src="assets/img/client-1.jpg" alt="Sophia Laurent" loading="lazy"><div><strong>Sophia &amp; James L.</strong><span>Maldives · Honeymoon</span></div></div>
+          </div>
+          <div class="testi__item">
+            <blockquote>“I've travelled with many agencies, but none come close. Our Kyoto itinerary opened doors I didn't know existed — private tea ceremonies, temples after dark. Simply extraordinary.”</blockquote>
+            <div class="testi__person"><img src="assets/img/client-2.jpg" alt="Daniel Okafor" loading="lazy"><div><strong>Daniel O.</strong><span>Japan · Culture Journey</span></div></div>
+          </div>
+          <div class="testi__item">
+            <blockquote>“From the yacht in the Aegean to the cliffside suite in Santorini, it felt like the whole trip had been designed just for us. Their concierge answered at 3am without hesitation.”</blockquote>
+            <div class="testi__person"><img src="assets/img/client-3.jpg" alt="Emily Carter" loading="lazy"><div><strong>Emily C.</strong><span>Greece · Island Hopping</span></div></div>
+          </div>
+        </div>
+
+        <div class="testi__nav">
+          <button class="testi__arrow" id="testiPrev" aria-label="Previous testimonial"><svg class="i"><use href="#i-left"/></svg></button>
+          <div class="testi__dots" id="testiDots"></div>
+          <button class="testi__arrow" id="testiNext" aria-label="Next testimonial"><svg class="i"><use href="#i-arrow"/></svg></button>
+        </div>
+
+        <ul class="partners" data-reveal>
+          <li><svg class="i"><use href="#i-award"/></svg>Luxury Travel Specialist</li>
+          <li><svg class="i"><use href="#i-shield"/></svg>Fully Bonded &amp; Protected</li>
+          <li><svg class="i"><use href="#i-gem"/></svg>Five-Star Partner Network</li>
+          <li><svg class="i"><use href="#i-lock"/></svg>Secure Payments</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ JOURNAL ============ -->
+    <section class="section" id="journal">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">The Journal</span>
+            <h2>Inspiration for the <em>curious</em> traveller</h2>
+          </div>
+          <a href="#" class="link-arrow">Read the journal <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <div class="blog-grid">
+          <article class="post" data-reveal style="--d:0s">
+            <a href="#" class="post__media"><img src="assets/img/blog-1.jpg" alt="Map, notebook and camera for trip planning" loading="lazy"><span class="post__date"><b>18</b><span>Nov</span></span></a>
+            <div class="post__meta">Travel Guide · 6 min read</div>
+            <h3><a href="#">The art of slow travel: planning a journey that lingers</a></h3>
+            <p>Why fewer stops and deeper stays create the most memorable trips of a lifetime.</p>
+            <a href="#" class="link-arrow">Read More <svg class="i"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="post" data-reveal style="--d:.15s">
+            <a href="#" class="post__media"><img src="assets/img/blog-2.jpg" alt="Traveller's flat lay with camera and sunglasses" loading="lazy"><span class="post__date"><b>02</b><span>Nov</span></span></a>
+            <div class="post__meta">Insider Tips · 4 min read</div>
+            <h3><a href="#">What our curators always pack for a luxury escape</a></h3>
+            <p>The understated essentials seasoned travellers never leave home without.</p>
+            <a href="#" class="link-arrow">Read More <svg class="i"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="post" data-reveal style="--d:.3s">
+            <a href="#" class="post__media"><img src="assets/img/blog-3.jpg" alt="Aeroplane wing above the clouds" loading="lazy"><span class="post__date"><b>21</b><span>Oct</span></span></a>
+            <div class="post__meta">Destinations · 7 min read</div>
+            <h3><a href="#">Seven islands to discover before the rest of the world does</a></h3>
+            <p>From quiet Aegean hideaways to untouched atolls — our pick for the coming year.</p>
+            <a href="#" class="link-arrow">Read More <svg class="i"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--sand" id="contact">
+      <div class="container">
+        <div class="contact__grid" data-reveal>
+          <div class="contact__info">
+            <span class="eyebrow">Get in Touch</span>
+            <h2>Let's design your <em>perfect</em> journey</h2>
+            <p>Tell us a little about your dream trip. A dedicated travel curator will reply within one business day.</p>
+            <ul class="contact__list">
+              <li><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><div><small>Visit Us</small><span>One Harbour Plaza, Suite 1200<br>Miami, FL 33131</span></div></li>
+              <li><span class="ic"><svg class="i"><use href="#i-phone"/></svg></span><div><small>Call Us</small><span>+1 (555) 014-2290</span></div></li>
+              <li><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><div><small>Email</small><span>concierge@voyara.travel</span></div></li>
+              <li><span class="ic"><svg class="i"><use href="#i-clock"/></svg></span><div><small>Concierge Hours</small><span>Available 24 / 7, worldwide</span></div></li>
+            </ul>
+          </div>
+
+          <form class="contact__form" id="contactForm" novalidate>
+            <h3>Request a Bespoke Itinerary</h3>
+            <p>Complimentary consultation · No obligation</p>
+            <div class="form-grid">
+              <div class="field"><label for="c-name">Full Name</label><input id="c-name" name="name" type="text" required placeholder="Your name"></div>
+              <div class="field"><label for="c-email">Email Address</label><input id="c-email" name="email" type="email" required placeholder="you@example.com"></div>
+              <div class="field"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" placeholder="+1 000 000 0000"></div>
+              <div class="field"><label for="c-dest">Destination</label>
+                <select id="c-dest" name="destination">
+                  <option value="">Select a destination</option>
+                  <option>Maldives</option><option>Santorini</option><option>Kyoto</option><option>Paris</option><option>Dubai</option><option>Bali</option><option>Swiss &amp; Italian Alps</option><option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field"><label for="c-date">Travel Date</label><input id="c-date" name="date" type="date"></div>
+              <div class="field"><label for="c-budget">Budget per Person</label>
+                <select id="c-budget" name="budget">
+                  <option value="">Select budget</option>
+                  <option>$3,000 – $5,000</option><option>$5,000 – $10,000</option><option>$10,000 – $20,000</option><option>$20,000+</option>
+                </select>
+              </div>
+              <div class="field field--full"><label for="c-msg">Tell us about your dream trip</label><textarea id="c-msg" name="message" placeholder="Occasion, interests, travel style..."></textarea></div>
+            </div>
+            <div class="form-foot">
+              <small><svg class="i"><use href="#i-lock"/></svg>Your details are kept private.</small>
+              <button type="submit" class="btn btn--gold">Send Enquiry <svg class="i"><use href="#i-arrow"/></svg></button>
+            </div>
+            <div class="form-msg" id="formMsg" role="status"><svg class="i"><use href="#i-check"/></svg><span></span></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a href="#home" class="logo" aria-label="Voyara home">
+            <svg class="logo__mark"><use href="#logo-mark"/></svg>
+            <span class="logo__text"><span class="logo__name">VOYARA</span><span class="logo__tag">LUXURY JOURNEYS</span></span>
+          </a>
+          <p>Bespoke luxury journeys to the world's most extraordinary places — thoughtfully designed, flawlessly delivered.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-insta"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg class="i"><use href="#i-fb"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg class="i"><use href="#i-in"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg class="i"><use href="#i-yt"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer__links">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#journeys">Signature Journeys</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#journal">Journal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer__links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Guest Stories</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="brand.html">Brand Guidelines</a></li>
+            <li><a href="#">Travel Insurance</a></li>
+          </ul>
+        </div>
+        <div class="newsletter">
+          <h4>The Insider List</h4>
+          <p>Private offers, new journeys and travel inspiration — delivered monthly.</p>
+          <form id="newsForm">
+            <input type="email" placeholder="Your email address" aria-label="Email address" required>
+            <button type="submit" aria-label="Subscribe"><svg class="i"><use href="#i-arrow"/></svg></button>
+          </form>
+          <p class="newsletter__note" id="newsNote">No spam. Unsubscribe anytime.</p>
+        </div>
+      </div>
+
+      <div class="footer__big" aria-hidden="true">VOYARA</div>
+
+      <div class="footer__bottom">
+        <span>&copy; <span id="year">2026</span> Voyara Luxury Journeys. All rights reserved.</span>
+        <span class="credit">Designed &amp; Developed by <strong>TMK Global LLC</strong></span>
+        <nav aria-label="Legal"><a href="#">Privacy</a><a href="#">Terms</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__btn lightbox__close" id="lbClose" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button>
+    <button class="lightbox__btn lightbox__prev" id="lbPrev" aria-label="Previous"><svg class="i"><use href="#i-left"/></svg></button>
+    <img src="" alt="" id="lbImg">
+    <button class="lightbox__btn lightbox__next" id="lbNext" aria-label="Next"><svg class="i"><use href="#i-arrow"/></svg></button>
+  </div>
+
+  <!-- Back to top -->
+  <a href="#home" class="to-top" id="toTop" aria-label="Back to top">
+    <svg class="progress" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25"/></svg>
+    <svg class="i"><use href="#i-up"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
